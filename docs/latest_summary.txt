@@ -2,7 +2,7 @@ MARKET DASHBOARD — DAILY — 2026-11-24
 Regime: RED (protect cash)
 
 Why:
-  - RED: VIX term structure in backwardation (VIX3M-VIX -1.12 ≤ 0.0 threshold - a stress signal)
+  - RED: VIX term structure in backwardation (VIX3M-VIX -0.89 ≤ 0.0 threshold - a stress signal)
 
 Bear Indicator: Bearish (8/8)
   - Avg core CMF weak (-0.309)
@@ -28,21 +28,21 @@ Fed Liquidity: Neutral (50.0/100)
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
 CSP candidates: 5 pass all gates, 13 watch-only
-  - INTC $57.0 2026-12-24 (30D) -> 84.31% ann.
-  - BE $150.0 2026-12-31 (37D) -> 83.65% ann.
-  - CRWV $40.0 2026-12-31 (37D) -> 74.48% ann.
-  - IREN $11.0 2026-12-31 (37D) -> 69.95% ann.
-  - SOFI $12.0 2026-12-24 (30D) -> 45.62% ann.
+  - IREN $10.0 2026-12-24 (30D) -> 93.68% ann.
+  - CRWV $35.0 2026-12-24 (30D) -> 91.08% ann.
+  - BE $135.0 2026-12-31 (37D) -> 77.09% ann.
+  - INTC $50.0 2026-12-24 (30D) -> 75.92% ann.
+  - SOFI $12.5 2026-12-24 (30D) -> 68.13% ann.
 
 Earnings scheduled: 3 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-11-23)
-  - sectors: EOD (obs 2026-11-23)
-  - volatility: EOD (obs 2026-11-23)
-  - rates: EOD (obs 2026-11-20)
+  - breadth: EOD (obs 2026-11-24)
+  - sectors: EOD (obs 2026-11-24)
+  - volatility: EOD (obs 2026-11-24)
+  - rates: EOD (obs 2026-11-23)
   - news: EOD (obs 2026-11-24)
   - earnings: EOD (obs 2026-11-24)
   - options_chain: EOD (obs 2026-11-24)
