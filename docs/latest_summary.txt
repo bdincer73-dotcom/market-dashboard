@@ -1,8 +1,9 @@
-MARKET DASHBOARD — DAILY — 2026-11-24
+MARKET DASHBOARD — DAILY — 2026-11-25
 Regime: RED (protect cash)
 
 Why:
-  - RED: VIX term structure in backwardation (VIX3M-VIX -0.89 ≤ 0.0 threshold - a stress signal)
+  - RED: VIX elevated at 28.29 (> 28.0 threshold)
+  - RED: VIX term structure in backwardation (VIX3M-VIX -2.0 ≤ 0.0 threshold - a stress signal)
 
 Bear Indicator: Bearish (8/8)
   - Avg core CMF weak (-0.309)
@@ -27,25 +28,28 @@ Fed Liquidity: Neutral (50.0/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 5 pass all gates, 13 watch-only
-  - IREN $10.0 2026-12-24 (30D) -> 93.68% ann.
-  - CRWV $35.0 2026-12-24 (30D) -> 91.08% ann.
-  - BE $135.0 2026-12-31 (37D) -> 77.09% ann.
-  - INTC $50.0 2026-12-24 (30D) -> 75.92% ann.
-  - SOFI $12.5 2026-12-24 (30D) -> 68.13% ann.
+CSP candidates: 8 pass all gates, 10 watch-only
+  - IREN $10.0 2026-12-31 (36D) -> 92.26% ann.
+  - CRWV $35.0 2026-12-31 (36D) -> 88.06% ann.
+  - DRAM $30.0 2026-12-31 (36D) -> 64.55% ann.
+  - LRCX $165.0 2026-12-31 (36D) -> 62.98% ann.
+  - INTC $48.0 2026-12-31 (36D) -> 61.47% ann.
+  - GLW $90.0 2026-12-31 (36D) -> 56.89% ann.
+  - SOFI $12.5 2026-12-31 (36D) -> 56.78% ann.
+  - BE $115.0 2026-12-31 (36D) -> 50.43% ann.
 
 Earnings scheduled: 3 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-11-24)
-  - sectors: EOD (obs 2026-11-24)
-  - volatility: EOD (obs 2026-11-24)
-  - rates: EOD (obs 2026-11-23)
-  - news: EOD (obs 2026-11-24)
-  - earnings: EOD (obs 2026-11-24)
-  - options_chain: EOD (obs 2026-11-24)
+  - breadth: EOD (obs 2026-11-25)
+  - sectors: EOD (obs 2026-11-25)
+  - volatility: EOD (obs 2026-11-25)
+  - rates: EOD (obs 2026-11-24)
+  - news: EOD (obs 2026-11-25)
+  - earnings: EOD (obs 2026-11-25)
+  - options_chain: EOD (obs 2026-11-25)
   - consumer_sentiment: EOD (obs 2026-10-01)
   - bear_indicator: STALE (obs 2026-11-20)
   - fomo_fragility: STALE (obs 2026-11-20)
