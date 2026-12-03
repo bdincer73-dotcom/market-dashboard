@@ -1,8 +1,8 @@
-MARKET DASHBOARD — DAILY — 2026-12-02
-Regime: GREEN (normal risk)
+MARKET DASHBOARD — DAILY — 2026-12-03
+Regime: RED (protect cash)
 
 Why:
-  - GREEN: breadth stable/rising, RSP confirming, VIX calm, leadership broad - no rule tripped
+  - RED: RSP underperforming SPY over 5D (-1.17 pts < -0.5 threshold)
 
 Bear Indicator: Cautionary (4/8)
   - Avg core CMF weak (-0.211)
@@ -23,20 +23,23 @@ Fed Liquidity: Neutral (56.1/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 0 pass all gates, 0 watch-only
+CSP candidates: 3 pass all gates, 15 watch-only
+  - CRWV $50.0 2027-01-08 (36D) -> 98.96% ann.
+  - INTC $60.0 2027-01-08 (36D) -> 68.94% ann.
+  - SOFI $12.0 2027-01-08 (36D) -> 27.88% ann.
 
-Earnings scheduled: 8 tickers in next 60D
+Earnings scheduled: 9 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-01)
-  - sectors: EOD (obs 2026-12-01)
-  - volatility: EOD (obs 2026-12-02)
-  - rates: EOD (obs 2026-11-30)
-  - news: EOD (obs 2026-12-02)
-  - earnings: EOD (obs 2026-12-02)
-  - options_chain: EOD (obs 2026-12-02)
+  - breadth: EOD (obs 2026-12-03)
+  - sectors: EOD (obs 2026-12-03)
+  - volatility: EOD (obs 2026-12-03)
+  - rates: EOD (obs 2026-12-01)
+  - news: EOD (obs 2026-12-03)
+  - earnings: EOD (obs 2026-12-03)
+  - options_chain: EOD (obs 2026-12-03)
   - consumer_sentiment: EOD (obs 2026-10-01)
   - bear_indicator: STALE (obs 2026-11-27)
   - fomo_fragility: STALE (obs 2026-11-27)
