@@ -1,9 +1,8 @@
 MARKET DASHBOARD — DAILY — 2026-12-08
-Regime: RED (protect cash)
+Regime: AMBER (selective)
 
 Why:
-  - RED: 20D breadth Δ-10.2 and 50D breadth Δ-3.4 both deteriorating (both ≤ -2.0 threshold)
-  - RED: 200D breadth weakening (Δ-2.4 ≤ -2.0 threshold)
+  - AMBER: VIX outside calm band (21.83, calm range is 12.0–20.0)
 
 Bear Indicator: Watch (3/8)
   - Avg core CMF weak (-0.048)
@@ -24,29 +23,29 @@ Fed Liquidity: Neutral (44.4/100)
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
 CSP candidates: 13 pass all gates, 5 watch-only
-  - COHR $225.0 2027-01-08 (31D) -> 101.0% ann.
-  - IREN $11.0 2027-01-15 (38D) -> 97.8% ann.
-  - DRAM $36.0 2027-01-15 (38D) -> 65.64% ann.
-  - CRWV $35.0 2027-01-15 (38D) -> 60.65% ann.
-  - CLS $160.0 2027-01-15 (38D) -> 55.23% ann.
-  - BE $160.0 2027-01-15 (38D) -> 53.73% ann.
-  - MRVL $125.0 2027-01-15 (38D) -> 47.49% ann.
-  - INTC $47.0 2027-01-15 (38D) -> 40.06% ann.
-  - GLW $90.0 2027-01-15 (38D) -> 33.08% ann.
+  - CLS $185.0 2027-01-15 (38D) -> 90.86% ann.
+  - LRCX $185.0 2027-01-15 (38D) -> 78.82% ann.
+  - IREN $10.0 2027-01-15 (38D) -> 72.04% ann.
+  - CRWV $35.0 2027-01-15 (38D) -> 58.18% ann.
+  - COHR $195.0 2027-01-15 (38D) -> 57.39% ann.
+  - BE $155.0 2027-01-15 (38D) -> 50.01% ann.
+  - STX $440.0 2027-01-15 (38D) -> 48.68% ann.
+  - MRVL $125.0 2027-01-15 (38D) -> 43.8% ann.
+  - GLW $95.0 2027-01-15 (38D) -> 41.96% ann.
+  - DRAM $33.0 2027-01-15 (38D) -> 40.75% ann.
+  - INTC $47.0 2027-01-08 (31D) -> 40.08% ann.
+  - ASML $1260.0 2027-01-15 (38D) -> 38.27% ann.
   - VRT $160.0 2027-01-15 (38D) -> 32.6% ann.
-  - LRCX $155.0 2027-01-15 (38D) -> 31.6% ann.
-  - SOFI $11.0 2027-01-15 (38D) -> 27.94% ann.
-  - ASML $1180.0 2027-01-15 (38D) -> 24.5% ann.
 
 Earnings scheduled: 12 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-07)
-  - sectors: EOD (obs 2026-12-07)
-  - volatility: EOD (obs 2026-12-07)
-  - rates: EOD (obs 2026-12-04)
+  - breadth: EOD (obs 2026-12-08)
+  - sectors: EOD (obs 2026-12-08)
+  - volatility: EOD (obs 2026-12-08)
+  - rates: EOD (obs 2026-12-07)
   - news: EOD (obs 2026-12-08)
   - earnings: EOD (obs 2026-12-08)
   - options_chain: EOD (obs 2026-12-08)
