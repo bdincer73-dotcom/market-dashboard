@@ -1,10 +1,8 @@
-MARKET DASHBOARD — DAILY — 2026-12-11
+MARKET DASHBOARD — DAILY — 2026-12-12
 Regime: RED (protect cash)
 
 Why:
-  - RED: 20D breadth Δ-28.2 and 50D breadth Δ-15.8 both deteriorating (both ≤ -2.0 threshold)
-  - RED: 200D breadth weakening (Δ-5.4 ≤ -2.0 threshold)
-  - RED: VIX term structure in backwardation (VIX3M-VIX -0.4 ≤ 0.0 threshold - a stress signal)
+  - RED: 200D breadth weakening (Δ-2.4 ≤ -2.0 threshold)
 
 Bear Indicator: Watch (3/8)
   - Avg core CMF weak (-0.048)
@@ -24,21 +22,27 @@ Fed Liquidity: Neutral (44.4/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 1 pass all gates, 0 watch-only
-  - VRT $160.0 2027-01-15 (35D) -> 35.39% ann.
+CSP candidates: 7 pass all gates, 11 watch-only
+  - IREN $10.0 2027-01-15 (34D) -> 96.62% ann.
+  - CRWV $30.0 2027-01-15 (34D) -> 50.46% ann.
+  - MRVL $130.0 2027-01-15 (34D) -> 50.13% ann.
+  - BE $140.0 2027-01-15 (34D) -> 44.32% ann.
+  - INTC $47.0 2027-01-15 (34D) -> 41.8% ann.
+  - ASML $1240.0 2027-01-15 (34D) -> 37.88% ann.
+  - SOFI $10.0 2027-01-15 (34D) -> 11.81% ann.
 
 Earnings scheduled: 13 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-10)
-  - sectors: EOD (obs 2026-12-10)
-  - volatility: EOD (obs 2026-12-10)
-  - rates: EOD (obs 2026-12-09)
-  - news: EOD (obs 2026-12-11)
-  - earnings: EOD (obs 2026-12-11)
-  - options_chain: EOD (obs 2026-12-11)
+  - breadth: EOD (obs 2026-12-11)
+  - sectors: EOD (obs 2026-12-11)
+  - volatility: EOD (obs 2026-12-11)
+  - rates: EOD (obs 2026-12-10)
+  - news: EOD (obs 2026-12-12)
+  - earnings: EOD (obs 2026-12-12)
+  - options_chain: EOD (obs 2026-12-12)
   - consumer_sentiment: EOD (obs 2026-10-01)
   - bear_indicator: STALE (obs 2026-12-04)
   - fomo_fragility: STALE (obs 2026-12-04)
