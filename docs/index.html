@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Market Dashboard — 2026-12-13 (Weekly)</title>
+<title>Market Dashboard — 2026-12-15 (Daily)</title>
 <style>
   :root {
     --green: #1e8e3e; --amber: #e8a33d; --red: #d93025; --yellow: #e0c33d;
@@ -95,11 +95,11 @@
   <header>
     <div>
       <h1>Daily + Weekly Market Dashboard</h1>
-      <div class="sub">Weekly run · 2026-12-13 · generated 2026-12-13T05:06:58+00:00</div>
+      <div class="sub">Daily run · 2026-12-15 · generated 2026-12-15T10:23:03+00:00</div>
     </div>
     <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
       <a href="analyzer.html" class="analyzer-link">🔒 Portfolio Analyzer</a>
-      <div class="badge AMBER">AMBER selective</div>
+      <div class="badge RED">RED protect cash</div>
     </div>
   </header>
 
@@ -152,13 +152,13 @@
 
   
   <div class="card" style="margin-bottom:24px;">
-    <h2>Bear Indicator (weekly) <span class="status-pill EOD">EOD</span>
+    <h2>Bear Indicator (weekly) <span class="status-pill STALE">STALE</span>
       
       <span class="badge Bearish">🔴 Bearish — 8/8</span>
       
     </h2>
     <div class="notes" style="margin-bottom:8px;">
-      As of 2026-12-13 — computed fresh this run.
+      As of 2026-12-13 — carried forward from the last Saturday run; recomputes weekly.
     </div>
     
     <div class="grid bear-grid" style="margin-bottom:12px;">
@@ -198,13 +198,13 @@
 
   
   <div class="card" style="margin-bottom:24px;">
-    <h2>FOMO Fragility Index (weekly) <span class="status-pill EOD">EOD</span>
+    <h2>FOMO Fragility Index (weekly) <span class="status-pill STALE">STALE</span>
       
       <span class="badge fomo-green">🟢 No euphoria — 38.7/100</span>
       
     </h2>
     <div class="notes" style="margin-bottom:8px;">
-      As of 2026-12-13 — computed fresh this run.
+      As of 2026-12-13 — carried forward from the last Saturday run; recomputes weekly.
       Euphoria/top companion to the Bear Indicator above — catches a levered, crowded, over-extended market, not a downtrend.
     </div>
     
@@ -226,20 +226,20 @@
       <li>Stretch: 1.0% of NDX names >2σ above 50D mean, 45.5% above 200DMA, RSI(14) 59.1</li><li>Leverage: margin debt +12.1% YoY, net investor credit -0.93$T, VXN 31.0 (as of Nov-26 for margin/credit)</li><li>Crowding: top 10 NDX names = 65.1% of index weight, AI-hardware basket correlation 0.80</li>
     </ul>
     <div class="fomo-action"><b>Action:</b> No euphoria. Normal operations.</div>
-    <div class="notes" style="margin-top:8px;">margin/credit data as of Nov-26 (FINRA publishes ~4 weeks after month-end - this lags the price-based axes). NDX weights from slickcharts.com, an unofficial aggregator, not the exchange or Invesco directly.</div>
+    <div class="notes" style="margin-top:8px;">Carried forward - FOMO Fragility Index only recomputes on the weekly (Saturday) run. Next fresh reading this coming Saturday.</div>
     
   </div>
   
 
   
   <div class="card" style="margin-bottom:24px;">
-    <h2>Fed Liquidity Indicator (weekly) <span class="status-pill EOD">EOD</span>
+    <h2>Fed Liquidity Indicator (weekly) <span class="status-pill STALE">STALE</span>
       
       <span class="badge fedliq-neutral">NEUTRAL — 59.9/100</span>
       
     </h2>
     <div class="notes" style="margin-bottom:8px;">
-      As of 2026-12-13 — computed fresh this run.
+      As of 2026-12-13 — carried forward from the last Saturday run; recomputes weekly.
       Macro overlay for CSP sizing — independent of breadth/technicals; a Contracting reading can justify smaller/safer sizing even when the regime call above looks fine.
     </div>
     
@@ -288,7 +288,7 @@
     </ul>
     <div class="fomo-action" style="margin-top:8px;"><b>High-beta/AI impact:</b> Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.</div>
     <div class="fomo-action" style="margin-top:8px;"><b>CSP sizing implication:</b> No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.</div>
-    <div class="notes" style="margin-top:8px;"></div>
+    <div class="notes" style="margin-top:8px;">Carried forward - Fed Liquidity Indicator only recomputes on the weekly (Saturday) run. Next fresh reading this coming Saturday.</div>
     
   </div>
   
@@ -297,13 +297,13 @@
     <div class="card">
       <h2>Breadth <span class="status-pill EOD">EOD</span></h2>
       
-      <div class="metric"><span>% above 20D SMA</span><span class="v">25.8%</span></div>
-      <div class="metric"><span>% above 50D SMA</span><span class="v">41.6%</span></div>
-      <div class="metric"><span>% above 200D SMA</span><span class="v">51.0%</span></div>
+      <div class="metric"><span>% above 20D SMA</span><span class="v">23.0%</span></div>
+      <div class="metric"><span>% above 50D SMA</span><span class="v">36.8%</span></div>
+      <div class="metric"><span>% above 200D SMA</span><span class="v">49.0%</span></div>
       <div class="metric"><span>Constituent coverage</span><span class="v">99.4%</span></div>
       
       <div class="metric"><span>Δ20D / Δ50D / Δ200D vs prior</span>
-        <span class="v">0.0 / 0.0 / 0.0</span></div>
+        <span class="v">-2.8 / -4.8 / -2.0</span></div>
       
       
     </div>
@@ -314,26 +314,26 @@
       
         
         <div class="metric"><span>VIX</span>
-          <span class="v">23.25
-            (-2.98 1D)</span></div>
+          <span class="v">23.73
+            (-0.88 1D)</span></div>
         
       
         
         <div class="metric"><span>VIX9D</span>
-          <span class="v">23.29
-            (-5.05 1D)</span></div>
+          <span class="v">25.27
+            (+1.98 1D)</span></div>
         
       
         
         <div class="metric"><span>VIX3M</span>
-          <span class="v">24.22
-            (-1.61 1D)</span></div>
+          <span class="v">25.06
+            (+0.84 1D)</span></div>
         
       
         
         <div class="metric"><span>VVIX</span>
-          <span class="v">106.25
-            (-9.27 1D)</span></div>
+          <span class="v">105.09
+            (-1.16 1D)</span></div>
         
       
       <div class="metric"><span>Term structure</span><span class="v">contango (calm)</span></div>
@@ -343,15 +343,15 @@
     <div class="card">
       <h2>Rates <span class="status-pill EOD">EOD</span></h2>
       
-      <div class="metric"><span>2Y Treasury</span><span class="v">4.78%</span></div>
-      <div class="metric"><span>10Y Treasury</span><span class="v">4.93%</span></div>
-      <div class="metric"><span>2s10s spread</span><span class="v">15.0 bps</span></div>
+      <div class="metric"><span>2Y Treasury</span><span class="v">4.74%</span></div>
+      <div class="metric"><span>10Y Treasury</span><span class="v">4.88%</span></div>
+      <div class="metric"><span>2s10s spread</span><span class="v">14.0 bps</span></div>
       <div class="notes">FedWatch distribution not automated in R1 — <a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" style="color:inherit;">official tool</a></div>
       
     </div>
 
     <div class="card">
-      <h2>Sector rotation (RSP vs SPY 5D: -0.45 pts)
+      <h2>Sector rotation (RSP vs SPY 5D: -0.18 pts)
         <span class="status-pill EOD">EOD</span></h2>
       
       <table>
@@ -360,100 +360,100 @@
         <tr>
           <td>1</td>
           <td>XLC</td>
-          <td class="pos">1.32</td>
-          <td class="pos">2.73</td>
-          <td class="pos">3.18</td>
-          <td class="pos">10.03</td>
+          <td class="neg">-1.92</td>
+          <td class="neg">-0.96</td>
+          <td class="pos">0.15</td>
+          <td class="pos">7.7</td>
         </tr>
         
         <tr>
           <td>2</td>
           <td>XLRE <small>(def.)</small></td>
-          <td class="pos">0.46</td>
-          <td class="neg">-1.78</td>
-          <td class="neg">-1.78</td>
-          <td class="pos">5.07</td>
+          <td class="neg">-0.07</td>
+          <td class="neg">-1.47</td>
+          <td class="neg">-1.87</td>
+          <td class="pos">5.68</td>
         </tr>
         
         <tr>
           <td>3</td>
           <td>XLP <small>(def.)</small></td>
-          <td class="neg">-0.7</td>
-          <td class="neg">-3.61</td>
-          <td class="neg">-1.95</td>
-          <td class="pos">4.9</td>
+          <td class="neg">-0.26</td>
+          <td class="neg">-3.68</td>
+          <td class="neg">-3.57</td>
+          <td class="pos">3.98</td>
         </tr>
         
         <tr>
           <td>4</td>
-          <td>XLI</td>
-          <td class="pos">0.66</td>
-          <td class="neg">-4.17</td>
-          <td class="neg">-3.49</td>
-          <td class="pos">3.36</td>
+          <td>XLY</td>
+          <td class="pos">0.14</td>
+          <td class="neg">-1.62</td>
+          <td class="neg">-3.79</td>
+          <td class="pos">3.76</td>
         </tr>
         
         <tr>
           <td>5</td>
-          <td>XLY</td>
-          <td class="pos">0.8</td>
-          <td class="neg">-3.9</td>
-          <td class="neg">-4.31</td>
-          <td class="pos">2.54</td>
+          <td>XLI</td>
+          <td class="neg">-0.84</td>
+          <td class="neg">-2.85</td>
+          <td class="neg">-3.93</td>
+          <td class="pos">3.62</td>
         </tr>
         
         <tr>
           <td>6</td>
-          <td>XLV <small>(def.)</small></td>
-          <td class="neg">-0.1</td>
-          <td class="neg">-3.19</td>
-          <td class="neg">-4.46</td>
-          <td class="pos">2.39</td>
+          <td>XLU <small>(def.)</small></td>
+          <td class="pos">0.81</td>
+          <td class="neg">-4.55</td>
+          <td class="neg">-4.29</td>
+          <td class="pos">3.26</td>
         </tr>
         
         <tr>
           <td>7</td>
-          <td>XLU <small>(def.)</small></td>
-          <td class="neg">-2.5</td>
-          <td class="neg">-5.85</td>
-          <td class="neg">-4.57</td>
-          <td class="pos">2.28</td>
+          <td>XLV <small>(def.)</small></td>
+          <td class="neg">-0.59</td>
+          <td class="neg">-3.74</td>
+          <td class="neg">-5.53</td>
+          <td class="pos">2.02</td>
         </tr>
         
         <tr>
           <td>8</td>
           <td>XLB</td>
-          <td class="pos">0.22</td>
-          <td class="neg">-5.19</td>
-          <td class="neg">-4.74</td>
-          <td class="pos">2.11</td>
+          <td class="neg">-1.52</td>
+          <td class="neg">-5.07</td>
+          <td class="neg">-5.99</td>
+          <td class="pos">1.56</td>
         </tr>
         
         <tr>
           <td>9</td>
           <td>XLF</td>
-          <td class="neg">-0.66</td>
-          <td class="neg">-3.79</td>
-          <td class="neg">-6.7</td>
-          <td class="pos">0.15</td>
+          <td class="neg">-1.2</td>
+          <td class="neg">-4.6</td>
+          <td class="neg">-8.55</td>
+          <td class="neg">-1.0</td>
         </tr>
         
         <tr>
           <td>10</td>
-          <td>XLE</td>
-          <td class="neg">-4.81</td>
-          <td class="neg">-6.5</td>
-          <td class="neg">-8.57</td>
-          <td class="neg">-1.72</td>
+          <td>XLK</td>
+          <td class="neg">-1.85</td>
+          <td class="neg">-2.57</td>
+          <td class="neg">-10.04</td>
+          <td class="neg">-2.49</td>
         </tr>
         
         <tr>
           <td>11</td>
-          <td>XLK</td>
-          <td class="pos">1.21</td>
-          <td class="neg">-2.95</td>
-          <td class="neg">-10.19</td>
-          <td class="neg">-3.34</td>
+          <td>XLE</td>
+          <td class="neg">-0.92</td>
+          <td class="neg">-6.74</td>
+          <td class="neg">-10.28</td>
+          <td class="neg">-2.73</td>
         </tr>
         
       </table>
@@ -477,145 +477,16 @@
     <h2>Why this regime</h2>
     <div class="notes" style="margin-bottom:8px;">Every rule that actually tripped this run, each shown as the value that fired it vs. the threshold that triggered it. No trip = GREEN by default; see the legend above for what each color means.</div>
     <ul class="reasons">
-      <li>AMBER: short-term breadth soft (20D 25.8% < 40.0%, 50D 41.6% < 45.0%)</li><li>AMBER: RSP not yet confirming the rally (-0.45 pts, below the 0.0 confirm threshold but not underperforming)</li><li>AMBER: VIX outside calm band (23.25, calm range is 12.0–20.0)</li>
+      <li>RED: 20D breadth Δ-2.8 and 50D breadth Δ-4.8 both deteriorating (both ≤ -2.0 threshold)</li><li>RED: 200D breadth weakening (Δ-2.0 ≤ -2.0 threshold)</li><li>RED: 200D breadth level weak (49.0% < 50.0% threshold) - majority of names below their 200DMA, independent of this week's move</li>
     </ul>
   </div>
 
   <div class="card" style="margin-bottom:24px;">
     <h2>CSP candidates
-      <span class="status-pill EOD">EOD</span>
+      <span class="status-pill FAILED">FAILED</span>
     </h2>
     
-    <div class="notes" style="margin-bottom:10px;">
-      One representative strike per ticker, 30-40 DTE window.
-      Gates: return ≥ target, spread/OI liquidity, no earnings before expiry. Delta is an estimate (Black-Scholes from implied vol) - not a broker Greek.
-      7 pass all gates · 11 watch-only (failed a gate)
-    </div>
-    
-    <table>
-      <tr><th>Ticker</th><th>Spot</th><th>Strike</th><th>Expiry</th><th>DTE</th><th>Mid</th><th>Ann. return</th><th>Δ (est.)</th><th>Spread%</th><th>OI</th></tr>
-      
-      <tr>
-        <td>IREN</td>
-        <td>12.06</td>
-        <td>10.0</td>
-        <td>2027-01-15</td>
-        <td>33</td>
-        <td>0.9</td>
-        <td class="pos">99.55%</td>
-        <td>-0.247</td>
-        <td>6.7</td>
-        <td>26367</td>
-      </tr>
-      
-      <tr>
-        <td>CRWV</td>
-        <td>40.75</td>
-        <td>30.0</td>
-        <td>2027-01-15</td>
-        <td>33</td>
-        <td>1.41</td>
-        <td class="pos">51.98%</td>
-        <td>-0.148</td>
-        <td>2.8</td>
-        <td>112515</td>
-      </tr>
-      
-      <tr>
-        <td>BE</td>
-        <td>175.94</td>
-        <td>140.0</td>
-        <td>2027-01-15</td>
-        <td>33</td>
-        <td>5.78</td>
-        <td class="pos">45.66%</td>
-        <td>-0.172</td>
-        <td>7.8</td>
-        <td>2820</td>
-      </tr>
-      
-      <tr>
-        <td>INTC</td>
-        <td>54.65</td>
-        <td>47.0</td>
-        <td>2027-01-15</td>
-        <td>33</td>
-        <td>1.83</td>
-        <td class="pos">43.07%</td>
-        <td>-0.215</td>
-        <td>3.8</td>
-        <td>10004</td>
-      </tr>
-      
-      <tr>
-        <td>MRVL</td>
-        <td>148.86</td>
-        <td>125.0</td>
-        <td>2027-01-22</td>
-        <td>40</td>
-        <td>5.5</td>
-        <td class="pos">40.15%</td>
-        <td>-0.207</td>
-        <td>9.1</td>
-        <td>21</td>
-      </tr>
-      
-      <tr>
-        <td>ASML</td>
-        <td>1313.11</td>
-        <td>1240.0</td>
-        <td>2027-01-15</td>
-        <td>33</td>
-        <td>43.75</td>
-        <td class="pos">39.02%</td>
-        <td>-0.314</td>
-        <td>8.5</td>
-        <td>365</td>
-      </tr>
-      
-      <tr>
-        <td>SOFI</td>
-        <td>12.74</td>
-        <td>10.0</td>
-        <td>2027-01-15</td>
-        <td>33</td>
-        <td>0.11</td>
-        <td class="pos">12.17%</td>
-        <td>-0.085</td>
-        <td>9.1</td>
-        <td>40242</td>
-      </tr>
-      
-    </table>
-    
-    
-    <div class="notes" style="margin-top:12px; font-weight:600;">Watch only (failed a gate):</div>
-    <ul class="reasons">
-      
-      <li>APLD: bid/ask spread 115.1% > 10.0% of mid; open interest 0 < 10 minimum; earnings on 2027-01-05 falls before this expiry (40D out)</li>
-      
-      <li>COHR: bid/ask spread 13.4% > 10.0% of mid</li>
-      
-      <li>STX: bid/ask spread 32.0% > 10.0% of mid</li>
-      
-      <li>CLS: bid/ask spread 40.2% > 10.0% of mid</li>
-      
-      <li>TER: bid/ask spread 27.3% > 10.0% of mid</li>
-      
-      <li>DRAM: bid/ask spread 12.5% > 10.0% of mid</li>
-      
-      <li>WDC: bid/ask spread 38.6% > 10.0% of mid</li>
-      
-      <li>LRCX: bid/ask spread 13.7% > 10.0% of mid</li>
-      
-      <li>VRT: bid/ask spread 17.1% > 10.0% of mid</li>
-      
-      <li>GLW: bid/ask spread 32.0% > 10.0% of mid</li>
-      
-      <li>XLK: bid/ask spread 21.0% > 10.0% of mid</li>
-      
-    </ul>
-    
+    <div class="notes">no usable option chains retrieved; errors: ['APLD', 'ASML', 'BE', 'CLS', 'COHR', 'DRAM', 'GLW', 'INTC', 'IREN', 'LRCX', 'MRVL', 'SOFI', 'STX', 'TER', 'VRT', 'WDC', 'CRWV', 'XLK', 'BRR']</div>
     
   </div>
 
@@ -633,7 +504,7 @@
           <td>APLD</td>
           <td>2027-01-05</td>
           <td>TBD</td>
-          <td>23</td>
+          <td>21</td>
           <td>✓</td>
         </tr>
         
@@ -643,7 +514,7 @@
           <td>ASML</td>
           <td>2027-01-27</td>
           <td>amc</td>
-          <td>45</td>
+          <td>43</td>
           <td>✓</td>
         </tr>
         
@@ -653,7 +524,7 @@
           <td>BE</td>
           <td>2027-02-03</td>
           <td>amc</td>
-          <td>52</td>
+          <td>50</td>
           <td>✓</td>
         </tr>
         
@@ -663,7 +534,7 @@
           <td>CLS</td>
           <td>2027-01-26</td>
           <td>TBD</td>
-          <td>44</td>
+          <td>42</td>
           <td>✓</td>
         </tr>
         
@@ -673,7 +544,7 @@
           <td>COHR</td>
           <td>2027-02-02</td>
           <td>TBD</td>
-          <td>51</td>
+          <td>49</td>
           <td>✓</td>
         </tr>
         
@@ -687,7 +558,7 @@
           <td>INTC</td>
           <td>2027-01-20</td>
           <td>amc</td>
-          <td>38</td>
+          <td>36</td>
           <td>✓</td>
         </tr>
         
@@ -697,7 +568,7 @@
           <td>IREN</td>
           <td>2027-02-03</td>
           <td>TBD</td>
-          <td>52</td>
+          <td>50</td>
           <td>✓</td>
         </tr>
         
@@ -707,7 +578,7 @@
           <td>LRCX</td>
           <td>2027-01-26</td>
           <td>TBD</td>
-          <td>44</td>
+          <td>42</td>
           <td>✓</td>
         </tr>
         
@@ -719,7 +590,7 @@
           <td>SOFI</td>
           <td>2027-01-28</td>
           <td>amc</td>
-          <td>46</td>
+          <td>44</td>
           <td>✓</td>
         </tr>
         
@@ -729,7 +600,7 @@
           <td>STX</td>
           <td>2027-01-25</td>
           <td>TBD</td>
-          <td>43</td>
+          <td>41</td>
           <td>✓</td>
         </tr>
         
@@ -739,7 +610,7 @@
           <td>TER</td>
           <td>2027-02-01</td>
           <td>amc</td>
-          <td>50</td>
+          <td>48</td>
           <td>✓</td>
         </tr>
         
@@ -749,7 +620,7 @@
           <td>VRT</td>
           <td>2027-02-09</td>
           <td>amc</td>
-          <td>58</td>
+          <td>56</td>
           <td>✓</td>
         </tr>
         
@@ -759,7 +630,7 @@
           <td>WDC</td>
           <td>2027-01-27</td>
           <td>TBD</td>
-          <td>45</td>
+          <td>43</td>
           <td>✓</td>
         </tr>
         
@@ -787,18 +658,18 @@
           <div class="ticker-label">APLD</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=24358e3898dcc6b47babadaefcdc28a6be0ea1c901c5d6b287463c25af91a12f" target="_blank" rel="noopener">Soluna Holdings and Applied Digital sign $1B AI lease with ChronoScale (CEO interview)</a>
-            <span class="src">— Yahoo · 2026-12-11T23:53+00:00</span>
+            <a href="https://finnhub.io/api/news?id=87a85b7b455f25dcce0fda343ea798b2eb11d9d9e8c6f0cc20f7063022ed64d5" target="_blank" rel="noopener">Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap</a>
+            <span class="src">— Yahoo · 2026-12-14T23:05+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=4ef123c4784cbb345736b41994c805f132bb8f8a437d975baca6d4a497b4d2a6" target="_blank" rel="noopener">ERCOT Batch Zero Results, Soluna and Applied Digital’s $1B Lease, Dark Horse CTO Interview</a>
-            <span class="src">— Yahoo · 2026-12-11T23:49+00:00</span>
+            <a href="https://finnhub.io/api/news?id=68d5ecc54484dd5251e20ffcda9c00e126bb7e8a1bb1b5bb72167a8d36817e66" target="_blank" rel="noopener">Applied Digital sues rival Nscale’s CRO over alleged trade secret theft, FT says</a>
+            <span class="src">— Yahoo · 2026-12-14T20:50+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=ec6c92947cd9f533b7027a013c28f3a8cd917d1fd03ee365481fe397d4965ead" target="_blank" rel="noopener">CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing “Project Delays”</a>
-            <span class="src">— Yahoo · 2026-12-11T22:15+00:00</span>
+            <a href="https://finnhub.io/api/news?id=1aa2d87d4df3ea029694c43fae1c6eef1a3946b08811bbe5f73dbf33191e900b" target="_blank" rel="noopener">APLD Stock Extends Sell-Off: Applied Digital Sues Former Executive Over Alleged Trade Secret Theft For Nscale</a>
+            <span class="src">— Yahoo · 2026-12-14T19:44+00:00</span>
           </div>
           
         </div>
@@ -809,18 +680,18 @@
           <div class="ticker-label">ASML</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=ed0d249656992f831d834ea5e615bd7f22572654534a732e15a9bd418ad3859e" target="_blank" rel="noopener">The 5 Best Dividend Stocks to Buy Right Now for 2027</a>
-            <span class="src">— Yahoo · 2026-12-12T22:20+00:00</span>
+            <a href="https://finnhub.io/api/news?id=cc4536fad8a5b53e1207d6d0b4130e1e4ffdfee980a8c11906af1cfa7077fe56" target="_blank" rel="noopener">Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside</a>
+            <span class="src">— Yahoo · 2026-12-14T23:21+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=9dd6d52b78dd74bb61b7c79bca45225e058bd51f107a2117af47cc23ab77f946" target="_blank" rel="noopener">MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps</a>
-            <span class="src">— Yahoo · 2026-12-12T20:05+00:00</span>
+            <a href="https://finnhub.io/api/news?id=a26327c115dfcd82ee1ff8a11df426d509089467325e42e4216054f23ff60879" target="_blank" rel="noopener">Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?</a>
+            <span class="src">— Yahoo · 2026-12-14T22:05+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=198d6a5bfec6da8a507469d57565f1cb95f99cc4804f465fcb58c2560124fe78" target="_blank" rel="noopener">Applied Materials Rises 4% After Leading Thursday’s Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month</a>
-            <span class="src">— Yahoo · 2026-12-11T20:02+00:00</span>
+            <a href="https://finnhub.io/api/news?id=cafd037402cd825dc990924f5ad052b22c1e44e3ba7a3234242207508e705016" target="_blank" rel="noopener">Morgan Stanley Sees Asia’s Capital Spending Hitting “$16 Trillion by 2030.” Good News for TSMC and Caterpillar</a>
+            <span class="src">— Yahoo · 2026-12-14T15:54+00:00</span>
           </div>
           
         </div>
@@ -831,18 +702,18 @@
           <div class="ticker-label">BE</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=bd2d6950882376734ed5f15a412a3d295d466bdf1dfd73e89676d2dc9f32ede0" target="_blank" rel="noopener">SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.</a>
-            <span class="src">— Yahoo · 2026-12-13T03:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=2e6c1a69c2b433686e412a09ead9619c35ff321a19cfc277c0cf7e70c78f093c" target="_blank" rel="noopener">Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds</a>
+            <span class="src">— Yahoo · 2026-12-15T01:22+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=b2236ddcf23eec26afecdacc8e692535b6023112dc0bc1b278bffdea1d8a99da" target="_blank" rel="noopener">Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next</a>
-            <span class="src">— Yahoo · 2026-12-13T00:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=cd4c99c589e7568876a16672a4207cc4e2c81e24915674d38b221f8aa15752e0" target="_blank" rel="noopener">Bloom Energy Stocks Climb 3.63% on SpaceX's 4.3-Gigawatt Fuel Cell Plan</a>
+            <span class="src">— Yahoo · 2026-12-14T17:47+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=488481015bd72c5839f2bfed94a2eafb8084b5da07395d4f6ab3bea589567238" target="_blank" rel="noopener">He Went From $20K to $70M Using a Strategy Anyone Can Learn</a>
-            <span class="src">— Yahoo · 2026-12-12T23:34+00:00</span>
+            <a href="https://finnhub.io/api/news?id=a6b89c954941b73927d6cf39c463924147706c22bcaacdecf0bb703da7fb280e" target="_blank" rel="noopener">Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test</a>
+            <span class="src">— Yahoo · 2026-12-14T16:44+00:00</span>
           </div>
           
         </div>
@@ -853,18 +724,18 @@
           <div class="ticker-label">CLS</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=0c6944abc41160c012027239874f6b7d3b4679c6b125d004be65c0d3efa4cf5f" target="_blank" rel="noopener">Alphabet Will “Do Well if AI Decelerates” Too, per Gil Luria. Its Negative Free Cash Flow Explains Why</a>
-            <span class="src">— Yahoo · 2026-12-12T03:15+00:00</span>
+            <a href="https://finnhub.io/api/news?id=fa89ecb128ca2e82d4afdbd22adffc0068f75b62cc24cc5b4b4a3f6c735614a0" target="_blank" rel="noopener">“Not Seeing the Impact of Data Center Slowing” on Marvell’s Business, Says Its CEO. Its Raises Back Him</a>
+            <span class="src">— Yahoo · 2026-12-14T15:54+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=3fb1fad46ea807bcb452cb940d87e7fcd44d9a81ac169e5b5804c96bad6de734" target="_blank" rel="noopener">Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”</a>
-            <span class="src">— Yahoo · 2026-12-11T19:51+00:00</span>
+            <a href="https://finnhub.io/api/news?id=337845410b6e0a35799ab1258081a75851a8cc6eebd1943907f2032c84a648b3" target="_blank" rel="noopener">I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale</a>
+            <span class="src">— SeekingAlpha · 2026-12-14T13:52+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=b7f178547b4dc772ebe1360adca951fcc6f9b20ff12deb0a8dd2c36afe7b1b87" target="_blank" rel="noopener">Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: “Perhaps the Fifth Is xAI”</a>
-            <span class="src">— Yahoo · 2026-12-11T19:40+00:00</span>
+            <a href="https://finnhub.io/api/news?id=1f060336b73ce302999888af1e16c1cdb789a32d124d7bad52ce62202e72087e" target="_blank" rel="noopener">Opinion: The “Steroids of This AI Build-Out” Will Wear Off, per Jim Chanos. Can Nvidia’s Profits Hold?</a>
+            <span class="src">— Yahoo · 2026-12-13T21:36+00:00</span>
           </div>
           
         </div>
@@ -875,18 +746,18 @@
           <div class="ticker-label">COHR</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=8b42ad903ea9323545f5aeb83d99430c9ffc824df08b7001a684bd5930b8694a" target="_blank" rel="noopener">5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick</a>
-            <span class="src">— Yahoo · 2026-12-13T03:15+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c7f44986159f49bb6bdff94c9443fff25d17ede3b493aba283274346fa3c7e66" target="_blank" rel="noopener">S&P 500 After-Hours Gainers: Postmarket Movers</a>
+            <span class="src">— ChartMill · 2026-12-14T22:05+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=70ccb265f79bedc0bcd11b7550f9b86d388383870e19ef275b049db8c793fade" target="_blank" rel="noopener">Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?</a>
-            <span class="src">— Yahoo · 2026-12-13T00:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9076fab92bf4a6a84a8d321a4036e84bdd09f55b905e585c01ad89b52ccbd0f0" target="_blank" rel="noopener">Coherent (COHR) Stock Looks Stretched After Fresh AI Optics Buzz</a>
+            <span class="src">— Yahoo · 2026-12-14T19:08+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=41ec355e39c414ba0e2931c9120a4d0eb19f9d681f4e1d2dcd04b904396eabd7" target="_blank" rel="noopener">115% Upside for Marvell? Barclays Thinks So, and Here’s How</a>
-            <span class="src">— Yahoo · 2026-12-12T20:06+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9e6d909ec0a2be916de121ec4013db97387797aa9a161e3b18923e2870da22ac" target="_blank" rel="noopener">Coherent Rises 2% on BofA Upgrade as CEO Says 2027 Is “Basically Completely Booked Out”</a>
+            <span class="src">— Yahoo · 2026-12-14T17:55+00:00</span>
           </div>
           
         </div>
@@ -897,13 +768,18 @@
           <div class="ticker-label">DRAM</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=9e674cd81864bd587c44a4ac8b9f61a9249bd040ab4fe761846a1b4b9a218a08" target="_blank" rel="noopener">The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.</a>
-            <span class="src">— Yahoo · 2026-12-10T19:22+00:00</span>
+            <a href="https://finnhub.io/api/news?id=337845410b6e0a35799ab1258081a75851a8cc6eebd1943907f2032c84a648b3" target="_blank" rel="noopener">I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale</a>
+            <span class="src">— SeekingAlpha · 2026-12-14T13:52+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=06c18584c2fda1b48463207a13dd15add07f87b5b479a5d24f31a90095f4ebb6" target="_blank" rel="noopener">DRAM: Peak Euphoria Has Given Way To Peak Earnings Fears</a>
-            <span class="src">— SeekingAlpha · 2026-12-10T12:08+00:00</span>
+            <a href="https://finnhub.io/api/news?id=8b4b247b581f34355db306cf750861bb688c4455d210b286219019bd410699f9" target="_blank" rel="noopener">Oracle, Micron And Anthropic Test AI Stocks This Week</a>
+            <span class="src">— SeekingAlpha · 2026-12-14T06:31+00:00</span>
+          </div>
+          
+          <div class="headline">
+            <a href="https://finnhub.io/api/news?id=5f21f1f42c6b669297eeaaf1971fa15751840ccda062663e0c01121bc364f1ab" target="_blank" rel="noopener">Getting Positive On The Chips Trade: I Am Long Nvidia And Chip ETFs</a>
+            <span class="src">— SeekingAlpha · 2026-12-13T21:03+00:00</span>
           </div>
           
         </div>
@@ -914,18 +790,18 @@
           <div class="ticker-label">GLW</div>
           
           <div class="headline">
+            <a href="https://finnhub.io/api/news?id=fa78cac707d6d8be6eec617c5b8a85c304c1c287eb1b56942e03a93fe7bb929e" target="_blank" rel="noopener">Fiber Optic Components Market Forecast to Grow from $39.96 Billion (2026) to $69.51 Billion by 2032, Profiling Corning, Prysmian, Sumitomo Electric & 27 Other Key Players</a>
+            <span class="src">— Yahoo · 2026-12-14T14:42+00:00</span>
+          </div>
+          
+          <div class="headline">
+            <a href="https://finnhub.io/api/news?id=ad0349dddcd109f6ab5fc1d33eb83b7348312dd6f5201bda6a7cdb10c7a97122" target="_blank" rel="noopener">Corning CEO: Data centers can win over communities by being good neighbors</a>
+            <span class="src">— Yahoo · 2026-12-13T04:30+00:00</span>
+          </div>
+          
+          <div class="headline">
             <a href="https://finnhub.io/api/news?id=db6ab06ebb7502c686d5351e9a4c0eede5d03115420c898d33616ba3e88d6655" target="_blank" rel="noopener">3 Defensive Growth Stocks for Investors Looking Past AI Hype</a>
             <span class="src">— Yahoo · 2026-12-12T20:09+00:00</span>
-          </div>
-          
-          <div class="headline">
-            <a href="https://finnhub.io/api/news?id=d1a98aa2fbc60b5eaf5f445cdf729f3a23540ead7be509a967b167e657aff6bd" target="_blank" rel="noopener">Benzinga Bulls and Bears: Broadcom, Costco, SanDisk</a>
-            <span class="src">— Benzinga · 2026-12-12T09:00+00:00</span>
-          </div>
-          
-          <div class="headline">
-            <a href="https://finnhub.io/api/news?id=0481b97d1271a4e3c97d33c1947215a3ebb1f01df663e28a6cbdf5e29a47890a" target="_blank" rel="noopener">Corning (GLW) Is A Key Supplier In AI Chip Packaging</a>
-            <span class="src">— Yahoo · 2026-12-12T01:16+00:00</span>
           </div>
           
         </div>
@@ -936,18 +812,18 @@
           <div class="ticker-label">INTC</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=35a2c1288b47d4070381b34e76c19782526eb570b46e1150939b47b0ac5e0c0c" target="_blank" rel="noopener">Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand</a>
-            <span class="src">— Yahoo · 2026-12-12T15:12+00:00</span>
+            <a href="https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0" target="_blank" rel="noopener">Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck</a>
+            <span class="src">— Yahoo · 2026-12-15T09:25+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=73ae56caee027f35cb0caabc698ada0d41621e44543134ed7d9b762705b1e8cd" target="_blank" rel="noopener">Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.</a>
-            <span class="src">— Yahoo · 2026-12-12T13:55+00:00</span>
+            <a href="https://finnhub.io/api/news?id=d3772afe840ba4ff5bdb1bf7d6f2f8d0a1cdf545d6025cb1cbf18c2dd6347034" target="_blank" rel="noopener">NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 — Retail Traders Say AI Pullback Is A Buying Opportunity</a>
+            <span class="src">— Yahoo · 2026-12-15T06:25+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=7efaededcffee314a7575fbfeb023649682544497a811c94fc649f108a3e0486" target="_blank" rel="noopener">Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028</a>
-            <span class="src">— Yahoo · 2026-12-12T12:05+00:00</span>
+            <a href="https://finnhub.io/api/news?id=efb9e32e175e6d6a72f363a247e9474be4a848e4910081091dae0aaebdd65a10" target="_blank" rel="noopener">SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now.</a>
+            <span class="src">— Yahoo · 2026-12-15T01:01+00:00</span>
           </div>
           
         </div>
@@ -958,18 +834,18 @@
           <div class="ticker-label">IREN</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=bddf9494f7b041574167bf13bebc73e85f8b538ceecf4923c4e43c1469b89ad9" target="_blank" rel="noopener">Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?</a>
-            <span class="src">— Yahoo · 2026-12-12T16:06+00:00</span>
+            <a href="https://finnhub.io/api/news?id=87a85b7b455f25dcce0fda343ea798b2eb11d9d9e8c6f0cc20f7063022ed64d5" target="_blank" rel="noopener">Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap</a>
+            <span class="src">— Yahoo · 2026-12-14T23:05+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=9ba74ce686c0e57c3350dfeedacdc7c7f9a0a298881aca9c92425ad423ebdc04" target="_blank" rel="noopener">There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft</a>
-            <span class="src">— Yahoo · 2026-12-12T15:21+00:00</span>
+            <a href="https://finnhub.io/api/news?id=7df19fba8f81760e59a7d9f03efe5ca5c7c2be20205fa7204e12111032acab93" target="_blank" rel="noopener">Most Active US Stocks on December 14: Faraday Future Leads Volume</a>
+            <span class="src">— ChartMill · 2026-12-14T19:00+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=3008a7c0cab091c9418ee0eecadc8861c66fab169e132c5458ee73a2793c70ea" target="_blank" rel="noopener">Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’</a>
-            <span class="src">— Yahoo · 2026-12-11T22:30+00:00</span>
+            <a href="https://finnhub.io/api/news?id=8a4cd5bed4e7387563d0f504387116b9505929921edcc92f7018c7eb01b574c6" target="_blank" rel="noopener">Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It</a>
+            <span class="src">— Yahoo · 2026-12-14T18:54+00:00</span>
           </div>
           
         </div>
@@ -980,18 +856,18 @@
           <div class="ticker-label">LRCX</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=6be0661b9da2c8a06d0f4ad1fa93e5ac428671d63a4d59017ae38a3e639b2c42" target="_blank" rel="noopener">3 AI Chip Stocks Retail Investors May Watch as Funding Risks Hit Infrastructure</a>
-            <span class="src">— Yahoo · 2026-12-12T14:10+00:00</span>
+            <a href="https://finnhub.io/api/news?id=2664b03d7449926aca445127a0a11fbf86fa07ce7bb6b367e77b3c933894de95" target="_blank" rel="noopener">Can Lam Research (LRCX) Hold A Premium After China Concerns?</a>
+            <span class="src">— Yahoo · 2026-12-15T08:09+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=ecffb2e1a1feafd390d126f5d8f069c175baeaf49c639d8deac29112bc9ccd64" target="_blank" rel="noopener">Applied Materials Has Grown Its Dividend 18% a Year Over the Past Decade</a>
-            <span class="src">— Yahoo · 2026-12-12T14:07+00:00</span>
+            <a href="https://finnhub.io/api/news?id=73d978d8372a103bc2bd6b23a076b207eb67adf3ba882fdc374c939fa534c6a7" target="_blank" rel="noopener">Lam Research (LRCX) Commits $25 Million To Semiconductor Partnership</a>
+            <span class="src">— Yahoo · 2026-12-15T07:09+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=4b7922b5164961ac79b15ff78b7f22be10956257f628be0791147e1a772e32f2" target="_blank" rel="noopener">Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside</a>
-            <span class="src">— Yahoo · 2026-12-12T11:14+00:00</span>
+            <a href="https://finnhub.io/api/news?id=a58334eb8e8d9363079db296137d172e58c2157de18073957d81d10e07c48c4d" target="_blank" rel="noopener">NAND “Really Hasn’t Played a Big Role in the AI Story,” Says Lam Research’s CEO. Good News for Sandisk’s Pricing</a>
+            <span class="src">— Yahoo · 2026-12-14T18:50+00:00</span>
           </div>
           
         </div>
@@ -1002,18 +878,18 @@
           <div class="ticker-label">MRVL</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=f85ca23ce662e1c9de19ed927b02b6206a4bc444ef82f2d837890412e8f84ca5" target="_blank" rel="noopener">Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?</a>
-            <span class="src">— Yahoo · 2026-12-12T22:51+00:00</span>
+            <a href="https://finnhub.io/api/news?id=596fe42df200c1e36bdfce6675b5edabd05ab57600e7c2568e690ed0bb183644" target="_blank" rel="noopener">What Marvell Technology Holders Bought Into Before A 75% Run</a>
+            <span class="src">— Yahoo · 2026-12-15T07:08+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=41ec355e39c414ba0e2931c9120a4d0eb19f9d681f4e1d2dcd04b904396eabd7" target="_blank" rel="noopener">115% Upside for Marvell? Barclays Thinks So, and Here’s How</a>
-            <span class="src">— Yahoo · 2026-12-12T20:06+00:00</span>
+            <a href="https://finnhub.io/api/news?id=349e1ba2f4c621c6d685b0db7eab7f272e460ebefec0358a8aa0a6315bf641da" target="_blank" rel="noopener">Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside</a>
+            <span class="src">— Yahoo · 2026-12-14T23:38+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=d5fcb26b5c8a379396ae3bd31e22d17281742a9b2cf3b2c05d3d2ac5af3bcdf4" target="_blank" rel="noopener">Credo Is Down 39% in 2026 and Just Hit a New 52-Week Low. Is the Selling Overdone?</a>
-            <span class="src">— Yahoo · 2026-12-12T16:06+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c7f44986159f49bb6bdff94c9443fff25d17ede3b493aba283274346fa3c7e66" target="_blank" rel="noopener">S&P 500 After-Hours Gainers: Postmarket Movers</a>
+            <span class="src">— ChartMill · 2026-12-14T22:05+00:00</span>
           </div>
           
         </div>
@@ -1024,18 +900,18 @@
           <div class="ticker-label">SOFI</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=7434a992a8df048c1f3f273a0cfb130b6dbceefd7b697132236237add56e944b" target="_blank" rel="noopener">How Much XRP Would You Need to Become a Millionaire?</a>
-            <span class="src">— Yahoo · 2026-12-12T22:31+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c1bcae5422e33d1d91d4063015e21695444e09e1a4c02c527d9f3c8ac13ac0bd" target="_blank" rel="noopener">Chime Financial: The Right Way To Play A Squeezed Consumer, But At A Full Price</a>
+            <span class="src">— SeekingAlpha · 2026-12-15T02:15+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=10ecbfbfa9d36408e87cc27f3cd542b0acea5b333cba1e1c20c0cb1f7c736566" target="_blank" rel="noopener">XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?</a>
-            <span class="src">— Yahoo · 2026-12-12T18:31+00:00</span>
+            <a href="https://finnhub.io/api/news?id=efbd88e42738b7c842426b1623fcc7af6b23a0a42d86ded157734f2c6d8cb9e3" target="_blank" rel="noopener">IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run?</a>
+            <span class="src">— Yahoo · 2026-12-14T17:17+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=c7cdb45ffb84cb7f42c566906934348e451fc8cf2a2abacb13487be7ae1180e3" target="_blank" rel="noopener">SoFi Technologies Fell 54% While Profit Rose</a>
-            <span class="src">— Yahoo · 2026-12-12T18:11+00:00</span>
+            <a href="https://finnhub.io/api/news?id=8c3f83ec651fd08e2eac0d5c68c63b0c127f88533ef7023202ff2821d32a8ef7" target="_blank" rel="noopener">Is SoFi Stock a Buy, Sell, or Hold at Less Than Half Its Record High?</a>
+            <span class="src">— Yahoo · 2026-12-14T16:20+00:00</span>
           </div>
           
         </div>
@@ -1046,18 +922,18 @@
           <div class="ticker-label">STX</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d" target="_blank" rel="noopener">“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up</a>
-            <span class="src">— Yahoo · 2026-12-12T15:28+00:00</span>
+            <a href="https://finnhub.io/api/news?id=756742b1819cd788dcd09c0ed2d688be3d91da9d24a61358dd8d6a2eebecddb1" target="_blank" rel="noopener">S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall</a>
+            <span class="src">— ChartMill · 2026-12-14T20:05+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=5e6feb108ef8c164801a1c9d6c823583af03d92635bb84448f2b4d745fb25139" target="_blank" rel="noopener">Buyers Make “a 10-Year, 15-Year Commitment” on Land and Power, Says Sandisk’s CEO. His Memory Contracts Should Hold Too</a>
-            <span class="src">— Yahoo · 2026-12-12T15:28+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c4609a6fd678fca2ecea9be4ef85e3be3dac4a6bdfedadf31ccb9a6401ef8b56" target="_blank" rel="noopener">Seagate Technology Holdings (STX) Locks In Output Through 2027, Is The Valuation Gap Too Wide?</a>
+            <span class="src">— Yahoo · 2026-12-14T19:08+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=8a914ba4d1bd1451e80ebb1dbe0ed8bd2f66d30d5e756c936f716f55130b5bbf" target="_blank" rel="noopener">Barclays’ $1,250 Target Says Seagate’s Selloff Went Too Far</a>
-            <span class="src">— Yahoo · 2026-12-12T13:59+00:00</span>
+            <a href="https://finnhub.io/api/news?id=05c40ea6d54ab81846f1b746fc087e03e52ab5a9d3802c875c8a80fb835a47ed" target="_blank" rel="noopener">Seagate Stocks Climb 5.18% as Storage Rallies Despite Its CFO's Pricing Warning</a>
+            <span class="src">— Yahoo · 2026-12-14T17:42+00:00</span>
           </div>
           
         </div>
@@ -1068,18 +944,18 @@
           <div class="ticker-label">TER</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=7d601309cb2505b9c4f386b1dae0dcc90b6e9a4ed27479cd062d7ebaf613767e" target="_blank" rel="noopener">Teradyne (NASDAQ:TER) Delivers High-Growth Metrics and Improving Fundamentals</a>
-            <span class="src">— ChartMill · 2026-12-12T11:01+00:00</span>
+            <a href="https://finnhub.io/api/news?id=2d24f5c2a04401113a15093e24bd347d4699708f8343ed4131f032ca86ac607b" target="_blank" rel="noopener">Universal Display Corporation Announces the Appointment of New Board Member</a>
+            <span class="src">— Yahoo · 2026-12-14T21:15+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=ec97fa566abb5848d134392c1edb57a7f526f79907da753c3b8704fca359bca5" target="_blank" rel="noopener">S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers, Energy and Financials Among Decliners</a>
-            <span class="src">— ChartMill · 2026-12-11T20:06+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743" target="_blank" rel="noopener">Semiconductor Equipment’s Quality-Growth Discount Widens After 39% Six-Month Selloff</a>
+            <span class="src">— ChartMill · 2026-12-14T13:35+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=7f3421e52ad55bb9a8a7e02def383efd86f0aceb2bc05e05f186798178245bd0" target="_blank" rel="noopener">S&P 500 Top Movers in Today's US Session: Airlines Gain, Energy Stocks Fall</a>
-            <span class="src">— ChartMill · 2026-12-11T17:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=34386ffe20991712c4394dc49e4d82c2624c71ac5756fb29cdacee42b36ea2f8" target="_blank" rel="noopener">Why Did Teradyne Stock Rise?</a>
+            <span class="src">— Yahoo · 2026-12-14T13:25+00:00</span>
           </div>
           
         </div>
@@ -1090,18 +966,18 @@
           <div class="ticker-label">VRT</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=c65891a15cd89a612f43387f1cbedf4f1ddce616a784fdeb467e52aa236ce615" target="_blank" rel="noopener">3 US AI Infrastructure Stocks Built for Higher Rates</a>
-            <span class="src">— Yahoo · 2026-12-12T23:13+00:00</span>
+            <a href="https://finnhub.io/api/news?id=8e434870c4669efc17bdff27c028af6c9dce34a523d0d3b9b752302f3fa3dc4b" target="_blank" rel="noopener">Modexus Just Gained 139% in a Month on Samsung’s $267.35 Cash Offer. Take Profits, or Hold for the Close?</a>
+            <span class="src">— Yahoo · 2026-12-14T18:30+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=6a527dce86cb328cb1ea4c4b7825d25af781b59c0b4477fc3ef5b15dbdf4a3cf" target="_blank" rel="noopener">US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines</a>
-            <span class="src">— Yahoo · 2026-12-12T15:36+00:00</span>
+            <a href="https://finnhub.io/api/news?id=e3bad5cf88736a687f0122ca4e26904fdbd741b98f606e932458db1526d0f3b1" target="_blank" rel="noopener">What's Going To Happen With Vertiv Stock Next?</a>
+            <span class="src">— Yahoo · 2026-12-14T17:08+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=27def9593ea027e89a9b15a2556b44ead6efb4507e053aed2d5966574856f173" target="_blank" rel="noopener">Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv</a>
-            <span class="src">— Yahoo · 2026-12-12T09:07+00:00</span>
+            <a href="https://finnhub.io/api/news?id=54d202e1d07f6d4cabb71b84b703bd8d798d10bada526534bd794658a66fa8f4" target="_blank" rel="noopener">Vertiv (VRT): Earnings Power Beats Valuation De-Rating</a>
+            <span class="src">— Yahoo · 2026-12-14T16:30+00:00</span>
           </div>
           
         </div>
@@ -1112,18 +988,18 @@
           <div class="ticker-label">WDC</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=516c1d4ce24693b134804a7ac58f027a148af58fee61b9380377fa6f29def157" target="_blank" rel="noopener">Here's What $1,000 Invested in Sandisk Could Be Worth by the End of 2030</a>
-            <span class="src">— Yahoo · 2026-12-12T15:50+00:00</span>
+            <a href="https://finnhub.io/api/news?id=756742b1819cd788dcd09c0ed2d688be3d91da9d24a61358dd8d6a2eebecddb1" target="_blank" rel="noopener">S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall</a>
+            <span class="src">— ChartMill · 2026-12-14T20:05+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=894d8e21c1feb1b98c6590d177fb0fb0d3e0a866079dd59ef99fef7ca7b0439d" target="_blank" rel="noopener">“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up</a>
-            <span class="src">— Yahoo · 2026-12-12T15:28+00:00</span>
+            <a href="https://finnhub.io/api/news?id=05c40ea6d54ab81846f1b746fc087e03e52ab5a9d3802c875c8a80fb835a47ed" target="_blank" rel="noopener">Seagate Stocks Climb 5.18% as Storage Rallies Despite Its CFO's Pricing Warning</a>
+            <span class="src">— Yahoo · 2026-12-14T17:42+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=8a914ba4d1bd1451e80ebb1dbe0ed8bd2f66d30d5e756c936f716f55130b5bbf" target="_blank" rel="noopener">Barclays’ $1,250 Target Says Seagate’s Selloff Went Too Far</a>
-            <span class="src">— Yahoo · 2026-12-12T13:59+00:00</span>
+            <a href="https://finnhub.io/api/news?id=b9a0d19acf6736ca1c438f6cdc1a7aa46511b8db4790b7776112b79c2ef9170b" target="_blank" rel="noopener">S&P 500 Top Gainers and Decliners in Today's US Session</a>
+            <span class="src">— ChartMill · 2026-12-14T17:35+00:00</span>
           </div>
           
         </div>
@@ -1134,18 +1010,18 @@
           <div class="ticker-label">CRWV</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=b2236ddcf23eec26afecdacc8e692535b6023112dc0bc1b278bffdea1d8a99da" target="_blank" rel="noopener">Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next</a>
-            <span class="src">— Yahoo · 2026-12-13T00:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9df000dc02557c36ef2f64714168d29d2c86fb0dd11379482958671b16c7380a" target="_blank" rel="noopener">Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.</a>
+            <span class="src">— Yahoo · 2026-12-15T08:22+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=a8e03c2cde9ff6b0d21acd6e344aaf87699826e8ef47e60e231c99cb190e8bf1" target="_blank" rel="noopener">Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn</a>
-            <span class="src">— Yahoo · 2026-12-12T19:36+00:00</span>
+            <a href="https://finnhub.io/api/news?id=d3772afe840ba4ff5bdb1bf7d6f2f8d0a1cdf545d6025cb1cbf18c2dd6347034" target="_blank" rel="noopener">NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 — Retail Traders Say AI Pullback Is A Buying Opportunity</a>
+            <span class="src">— Yahoo · 2026-12-15T06:25+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=ad18d9e6e91e7911c197f75dcd445dc72cbb92bfb09fb7b4701132b039439d66" target="_blank" rel="noopener">CoreWeave Stock: Bears Are Focused on Funding. Bulls See Something Bigger.</a>
-            <span class="src">— Yahoo · 2026-12-12T16:30+00:00</span>
+            <a href="https://finnhub.io/api/news?id=71e87aca56414d709e141d091ecc4a332341c36a42d5f3f95770561949e68d76" target="_blank" rel="noopener">‘Big Short’ Steve Eisman Sees ORCL Caught Between Big Tech And Neoclouds — Baird Explains The Stock’s ‘Decimation’</a>
+            <span class="src">— Yahoo · 2026-12-15T04:30+00:00</span>
           </div>
           
         </div>
@@ -1156,18 +1032,18 @@
           <div class="ticker-label">XLK</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=a1922c9f91f47609d86db76e5b8d098fe62401546c59dc77d86f6421081eeca3" target="_blank" rel="noopener">The Neocloud Panic Has Chips Oversold</a>
-            <span class="src">— SeekingAlpha · 2026-12-12T11:00+00:00</span>
+            <a href="https://finnhub.io/api/news?id=b40070a3e0e7fb8d45bce71903a9b3fb1ec7a6c734fd1345ebd98ba5bc159136" target="_blank" rel="noopener">Sector Update: Tech Stocks Fall Late Afternoon</a>
+            <span class="src">— Yahoo · 2026-12-14T20:54+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=0f2e3fccb52003a01e15091b8d4326b1bfa52736690a7c4652f91ffb36bb734b" target="_blank" rel="noopener">Are Investors Favoring Defensive Or Cyclical Equity Factors?</a>
-            <span class="src">— SeekingAlpha · 2026-12-12T00:30+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9d3753c999cd4671eecc072152a936284b827a923e3c4f738d2cd2e52f5943c9" target="_blank" rel="noopener">Sector Update: Tech Stocks Fall Monday Afternoon</a>
+            <span class="src">— Yahoo · 2026-12-14T18:43+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=e83017bfb4b5842da184a6391cc2bb5f3b5e95749fabc45c6f8b3b7531d68989" target="_blank" rel="noopener">Tech Outperforms And Other Surprises</a>
-            <span class="src">— SeekingAlpha · 2026-12-11T21:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=f252370d1ea723dc4005315e1f4b58ce0705332f7eac012edb8811e905700428" target="_blank" rel="noopener">Exchange-Traded Funds Fall as US Equities Decline After Midday</a>
+            <span class="src">— Yahoo · 2026-12-14T18:13+00:00</span>
           </div>
           
         </div>
@@ -1180,18 +1056,18 @@
           <div class="ticker-label">GOOGL</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b" target="_blank" rel="noopener">OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?</a>
-            <span class="src">— Yahoo · 2026-12-13T00:20+00:00</span>
+            <a href="https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0" target="_blank" rel="noopener">Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck</a>
+            <span class="src">— Yahoo · 2026-12-15T09:25+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=e80a08a27dbccffb3564e495a21b58b5a917b4567856dad79340f18aaec14b26" target="_blank" rel="noopener">Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI</a>
-            <span class="src">— Yahoo · 2026-12-12T23:11+00:00</span>
+            <a href="https://finnhub.io/api/news?id=4aa01a203eb6e4c9bb218923bd74455687a94e0f9c087e41693617b460266836" target="_blank" rel="noopener">Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.</a>
+            <span class="src">— Yahoo · 2026-12-15T09:20+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=75ca32b30111594ae85336d19bef3ef0e6b2c68d2bddac5dbe09c91041ff8d97" target="_blank" rel="noopener">Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach</a>
-            <span class="src">— Yahoo · 2026-12-12T17:06+00:00</span>
+            <a href="https://finnhub.io/api/news?id=88437e163ccbc37e16e0c82f2e8c45ec8e8aa921ecdfe256cd0d64d43b572285" target="_blank" rel="noopener">OpenAI enlists Chinese ad agencies to attract overseas advertisers before 2027 IPO</a>
+            <span class="src">— Yahoo · 2026-12-15T09:00+00:00</span>
           </div>
           
         </div>
@@ -1202,18 +1078,18 @@
           <div class="ticker-label">MSFT</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=0adc1705dc835a4f5009744cbd368731c1a8ad3e60635a4f2825576cd1e457f9" target="_blank" rel="noopener">5 urgent governance challenges AI must answer</a>
-            <span class="src">— Yahoo · 2026-12-13T03:04+00:00</span>
+            <a href="https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0" target="_blank" rel="noopener">Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck</a>
+            <span class="src">— Yahoo · 2026-12-15T09:25+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b" target="_blank" rel="noopener">OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?</a>
-            <span class="src">— Yahoo · 2026-12-13T00:20+00:00</span>
+            <a href="https://finnhub.io/api/news?id=2ed50b7717b2aaad6b325cf48de0c6867654121c4dce1104f016bdcec7b3f47e" target="_blank" rel="noopener">Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.</a>
+            <span class="src">— Yahoo · 2026-12-15T09:24+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=9e899f715057122e5cf50eee2a49bd5cc4fd0ab05a207dc21c9f7919faf3d52c" target="_blank" rel="noopener">NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?</a>
-            <span class="src">— Yahoo · 2026-12-12T21:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9df000dc02557c36ef2f64714168d29d2c86fb0dd11379482958671b16c7380a" target="_blank" rel="noopener">Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.</a>
+            <span class="src">— Yahoo · 2026-12-15T08:22+00:00</span>
           </div>
           
         </div>
@@ -1224,18 +1100,18 @@
           <div class="ticker-label">META</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=29f109b6b17947e21639c0e20fbdab7478f041397f777c82a4afe17d7056b5ff" target="_blank" rel="noopener">Anthropic raises a red flag weeks before training its next model</a>
-            <span class="src">— Yahoo · 2026-12-13T00:37+00:00</span>
+            <a href="https://finnhub.io/api/news?id=88437e163ccbc37e16e0c82f2e8c45ec8e8aa921ecdfe256cd0d64d43b572285" target="_blank" rel="noopener">OpenAI enlists Chinese ad agencies to attract overseas advertisers before 2027 IPO</a>
+            <span class="src">— Yahoo · 2026-12-15T09:00+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=2cbc217e349738c1f4f2b5c13fab9f89bbe5cf5b1ec6d14021a142443f14a32d" target="_blank" rel="noopener">The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion</a>
-            <span class="src">— Yahoo · 2026-12-12T16:49+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9f82e5d5b78f8fd1657e446a7ded639859889441303d5cac1b8ede477bda054a" target="_blank" rel="noopener">Is the AI IPO Boom Fading? OpenAI and DeepSeek Will Test It in 2027</a>
+            <span class="src">— Yahoo · 2026-12-15T08:29+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=9ba74ce686c0e57c3350dfeedacdc7c7f9a0a298881aca9c92425ad423ebdc04" target="_blank" rel="noopener">There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft</a>
-            <span class="src">— Yahoo · 2026-12-12T15:21+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9df000dc02557c36ef2f64714168d29d2c86fb0dd11379482958671b16c7380a" target="_blank" rel="noopener">Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.</a>
+            <span class="src">— Yahoo · 2026-12-15T08:22+00:00</span>
           </div>
           
         </div>
@@ -1246,18 +1122,18 @@
           <div class="ticker-label">AMZN</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=f85ca23ce662e1c9de19ed927b02b6206a4bc444ef82f2d837890412e8f84ca5" target="_blank" rel="noopener">Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?</a>
-            <span class="src">— Yahoo · 2026-12-12T22:51+00:00</span>
+            <a href="https://finnhub.io/api/news?id=12ea5f53a8d157e495b55314480575a3eaf4566455f37a7c8d33c9494506735d" target="_blank" rel="noopener">Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets</a>
+            <span class="src">— Yahoo · 2026-12-15T09:32+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=9e899f715057122e5cf50eee2a49bd5cc4fd0ab05a207dc21c9f7919faf3d52c" target="_blank" rel="noopener">NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?</a>
-            <span class="src">— Yahoo · 2026-12-12T21:35+00:00</span>
+            <a href="https://finnhub.io/api/news?id=5405a76f369132b86451cae71133047202364e1e97732319c63df86d4ab70168" target="_blank" rel="noopener">Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 —  ‘It’s The Most Attractive Setup I’ve Seen Since 2023’</a>
+            <span class="src">— Yahoo · 2026-12-15T08:10+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=60359b707ae04986358b030f5f2bd9fa05e5499a1409d8f6af3e949110e657ba" target="_blank" rel="noopener">Netflix Just Won the World Cup Rights for 2030 and 2034</a>
-            <span class="src">— Yahoo · 2026-12-12T17:13+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c965a5d017499366c8ec09b3c37abbbecff5a972cb645ec4f950a6fb7ad0cbc4" target="_blank" rel="noopener">Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers</a>
+            <span class="src">— Yahoo · 2026-12-15T07:42+00:00</span>
           </div>
           
         </div>
@@ -1268,18 +1144,18 @@
           <div class="ticker-label">AAPL</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=c81b9b9f6cd44f8d8f8e6521554acc35e1f63fc9efb6261981a44e590aa7a840" target="_blank" rel="noopener">Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It</a>
-            <span class="src">— Yahoo · 2026-12-12T21:33+00:00</span>
+            <a href="https://finnhub.io/api/news?id=2ed50b7717b2aaad6b325cf48de0c6867654121c4dce1104f016bdcec7b3f47e" target="_blank" rel="noopener">Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.</a>
+            <span class="src">— Yahoo · 2026-12-15T09:24+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=c311bd126a0e917a20572542c5576a3a2457575088b78fa8d88d3d60e1e170fb" target="_blank" rel="noopener">Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.</a>
-            <span class="src">— Yahoo · 2026-12-12T20:30+00:00</span>
+            <a href="https://finnhub.io/api/news?id=c2a7418044830208751c98c8c17ad8fbded3d320b01aba8dabe4f5a27277e8e8" target="_blank" rel="noopener">Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund</a>
+            <span class="src">— Yahoo · 2026-12-15T06:45+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=425abf721ba2f689477033f8c00e4d05ac04afe6d6e052e4d10f869761338e9d" target="_blank" rel="noopener">Apple (AAPL) Deepens Its Ireland Footprint</a>
-            <span class="src">— Yahoo · 2026-12-12T17:17+00:00</span>
+            <a href="https://finnhub.io/api/news?id=7f017209c6b6d676db0d81ba6d934cfc7ac52d4c65f4e55b1396bd0bc4047beb" target="_blank" rel="noopener">$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value</a>
+            <span class="src">— Yahoo · 2026-12-15T01:33+00:00</span>
           </div>
           
         </div>
@@ -1290,18 +1166,18 @@
           <div class="ticker-label">NVDA</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=072629049a54ea71d3fa4e06c486efe92d3e36fcb9c516e278a8c34752c68535" target="_blank" rel="noopener">These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.</a>
-            <span class="src">— Yahoo · 2026-12-13T03:12+00:00</span>
+            <a href="https://finnhub.io/api/news?id=9897b350a051c8e0627af4267de230b2b9ee98f622b4a03894abe46022b697e7" target="_blank" rel="noopener">Vanguard’s Top Economist Told the WSJ You May Be “Sitting on Too Much Risk.” Here’s the 5-Minute Check</a>
+            <span class="src">— Yahoo · 2026-12-15T09:47+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=d7a3e3c66a6ac3394d472190d464ea9fb1593b7f8c178832ed9a33ce6887b5de" target="_blank" rel="noopener">Dan Ives says Jensen Huang's time at Nvidia may be running out</a>
-            <span class="src">— Yahoo · 2026-12-13T02:03+00:00</span>
+            <a href="https://finnhub.io/api/news?id=8f4ab254bf0aaa8542ed510d2d79cd2362c5d4eafff5d797d44fb14be37aeb25" target="_blank" rel="noopener">Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips</a>
+            <span class="src">— Yahoo · 2026-12-15T09:44+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=273f6649a0427fd1fe16d38c8aebb770c3e52f9988f12082c1dcfe55735c6181" target="_blank" rel="noopener">Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats</a>
-            <span class="src">— Yahoo · 2026-12-13T01:05+00:00</span>
+            <a href="https://finnhub.io/api/news?id=12ea5f53a8d157e495b55314480575a3eaf4566455f37a7c8d33c9494506735d" target="_blank" rel="noopener">Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets</a>
+            <span class="src">— Yahoo · 2026-12-15T09:32+00:00</span>
           </div>
           
         </div>
@@ -1312,18 +1188,18 @@
           <div class="ticker-label">TSLA</div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3" target="_blank" rel="noopener">Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?</a>
-            <span class="src">— Yahoo · 2026-12-13T01:20+00:00</span>
+            <a href="https://finnhub.io/api/news?id=d98f99a48d355a26ecc22b8310e2231ff29cadae4c5312b4d73289206c75ab49" target="_blank" rel="noopener">Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside</a>
+            <span class="src">— Yahoo · 2026-12-15T06:00+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d" target="_blank" rel="noopener">Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending</a>
-            <span class="src">— Yahoo · 2026-12-13T00:50+00:00</span>
+            <a href="https://finnhub.io/api/news?id=38ad47eced23cff71ae88c6773420b4de657bcb3f429e92c79492addc72a524e" target="_blank" rel="noopener">Elon Musk loves Reality View, but the feature he promised is late</a>
+            <span class="src">— Yahoo · 2026-12-15T04:07+00:00</span>
           </div>
           
           <div class="headline">
-            <a href="https://finnhub.io/api/news?id=315027f106cdd856db1a4e63eb50a288216a0e22850c68316b7a86eeaf2260c4" target="_blank" rel="noopener">Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.</a>
-            <span class="src">— Yahoo · 2026-12-12T20:20+00:00</span>
+            <a href="https://finnhub.io/api/news?id=f348e229d924d705ba9ca693e1d8dc9d6d3d5993c7201093d5d480f190ee6ddb" target="_blank" rel="noopener">‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges</a>
+            <span class="src">— Yahoo · 2026-12-15T04:05+00:00</span>
           </div>
           
         </div>
@@ -1338,60 +1214,60 @@
     
     <div class="health-row">
       <span>breadth · yfinance (constituents: wikipedia)</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:29+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-12-14 · retrieved 2026-12-15T10:22:42+00:00</span>
     </div>
     
     <div class="health-row">
       <span>sectors · yfinance</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:29+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-12-14 · retrieved 2026-12-15T10:22:42+00:00</span>
     </div>
     
     <div class="health-row">
       <span>volatility · yfinance</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:29+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-12-15 · retrieved 2026-12-15T10:22:42+00:00</span>
     </div>
     
     <div class="health-row">
       <span>rates · FRED</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-10 · retrieved 2026-12-13T05:06:30+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-12-11 · retrieved 2026-12-15T10:22:43+00:00</span>
     </div>
     
     <div class="health-row">
       <span>news · Finnhub</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-13 · retrieved 2026-12-13T05:06:45+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-12-15 · retrieved 2026-12-15T10:22:57+00:00</span>
     </div>
     
     <div class="health-row">
       <span>earnings · Finnhub</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-13 · retrieved 2026-12-13T05:06:46+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-12-15 · retrieved 2026-12-15T10:22:58+00:00</span>
     </div>
     
     <div class="health-row">
       <span>options_chain · yfinance</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-13 · retrieved 2026-12-13T05:06:52+00:00</span>
+      <span><span class="status-pill FAILED">FAILED</span> obs — · retrieved 2026-12-15T10:23:03+00:00</span>
     </div>
     
     <div class="health-row">
       <span>consumer_sentiment · FRED</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-10-01 · retrieved 2026-12-13T05:06:52+00:00</span>
+      <span><span class="status-pill EOD">EOD</span> obs 2026-10-01 · retrieved 2026-12-15T10:23:03+00:00</span>
     </div>
     
     <div class="health-row">
       <span>bear_indicator · yfinance + breadth module</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:53+00:00</span>
+      <span><span class="status-pill STALE">STALE</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:53+00:00</span>
     </div>
     
     <div class="health-row">
       <span>fomo_fragility · slickcharts (NDX weights, unofficial) + yfinance (OHLCV/VXN) + finra.org (margin, official)</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:57+00:00</span>
+      <span><span class="status-pill STALE">STALE</span> obs 2026-12-11 · retrieved 2026-12-13T05:06:57+00:00</span>
     </div>
     
     <div class="health-row">
       <span>fed_liquidity · FRED (WALCL, WTREGEN, RRPONTSYD, WRESBAL)</span>
-      <span><span class="status-pill EOD">EOD</span> obs 2026-12-09 · retrieved 2026-12-13T05:06:58+00:00</span>
+      <span><span class="status-pill STALE">STALE</span> obs 2026-12-09 · retrieved 2026-12-13T05:06:58+00:00</span>
     </div>
     
-    <div class="notes" style="margin-top:10px;">calc_version r1-scoring-v2 · run_id 20261213T050609Z</div>
+    <div class="notes" style="margin-top:10px;">calc_version r1-scoring-v2 · run_id 20261215T102221Z</div>
   </footer>
 </div>
 </body>
