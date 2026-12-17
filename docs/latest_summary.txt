@@ -1,9 +1,9 @@
-MARKET DASHBOARD — DAILY — 2026-12-16
+MARKET DASHBOARD — DAILY — 2026-12-17
 Regime: RED (protect cash)
 
 Why:
-  - RED: 200D breadth weakening (Δ-3.8 ≤ -2.0 threshold)
-  - RED: 200D breadth level weak (45.2% < 50.0% threshold) - majority of names below their 200DMA, independent of this week's move
+  - RED: 200D breadth level weak (48.6% < 50.0% threshold) - majority of names below their 200DMA, independent of this week's move
+  - RED: RSP underperforming SPY over 5D (-1.95 pts < -0.5 threshold)
 
 Bear Indicator: Bearish (8/8)
   - Avg core CMF weak (-0.082)
@@ -28,33 +28,27 @@ Fed Liquidity: Neutral (59.9/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 13 pass all gates, 5 watch-only
-  - IREN $10.0 2027-01-15 (30D) -> 87.6% ann.
-  - WDC $330.0 2027-01-15 (30D) -> 77.13% ann.
-  - CRWV $39.0 2027-01-22 (37D) -> 67.54% ann.
-  - GLW $100.0 2027-01-15 (30D) -> 63.51% ann.
-  - MRVL $140.0 2027-01-15 (30D) -> 50.84% ann.
-  - BE $160.0 2027-01-15 (30D) -> 49.66% ann.
-  - LRCX $165.0 2027-01-15 (30D) -> 47.41% ann.
-  - CLS $195.0 2027-01-15 (30D) -> 47.11% ann.
-  - VRT $160.0 2027-01-15 (30D) -> 43.72% ann.
-  - COHR $210.0 2027-01-15 (30D) -> 42.29% ann.
-  - DRAM $35.0 2027-01-15 (30D) -> 41.71% ann.
-  - SOFI $11.0 2027-01-15 (30D) -> 39.82% ann.
-  - INTC $45.0 2027-01-15 (30D) -> 36.23% ann.
+CSP candidates: 7 pass all gates, 11 watch-only
+  - IREN $12.0 2027-01-22 (36D) -> 100.54% ann.
+  - SOFI $12.0 2027-01-22 (36D) -> 44.78% ann.
+  - CRWV $40.0 2027-01-22 (36D) -> 43.6% ann.
+  - MRVL $150.0 2027-01-22 (36D) -> 37.99% ann.
+  - DRAM $37.5 2027-01-22 (36D) -> 37.85% ann.
+  - GLW $100.0 2027-01-22 (36D) -> 37.21% ann.
+  - BE $175.0 2027-01-22 (36D) -> 35.92% ann.
 
 Earnings scheduled: 13 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-16)
-  - sectors: EOD (obs 2026-12-16)
-  - volatility: EOD (obs 2026-12-16)
+  - breadth: EOD (obs 2026-12-17)
+  - sectors: EOD (obs 2026-12-17)
+  - volatility: EOD (obs 2026-12-17)
   - rates: EOD (obs 2026-12-15)
-  - news: EOD (obs 2026-12-16)
-  - earnings: EOD (obs 2026-12-16)
-  - options_chain: EOD (obs 2026-12-16)
+  - news: EOD (obs 2026-12-17)
+  - earnings: EOD (obs 2026-12-17)
+  - options_chain: EOD (obs 2026-12-17)
   - consumer_sentiment: EOD (obs 2026-10-01)
   - bear_indicator: STALE (obs 2026-12-11)
   - fomo_fragility: STALE (obs 2026-12-11)
