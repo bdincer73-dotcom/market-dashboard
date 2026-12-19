@@ -1,39 +1,33 @@
-MARKET DASHBOARD — DAILY — 2026-12-18
+MARKET DASHBOARD — WEEKLY — 2026-12-19
 Regime: RED (protect cash)
 
 Why:
-  - RED: RSP underperforming SPY over 5D (-1.22 pts < -0.5 threshold)
+  - RED: RSP underperforming SPY over 5D (-1.99 pts < -0.5 threshold)
 
-Bear Indicator: Bearish (8/8)
-  - Avg core CMF weak (-0.082)
-  - At least one index CMF negative (min -0.16)
-  - %>50DMA below 50% (41.6%)
-  - %>200DMA below 55% (51.0%)
-  - Net New Hi% below 2% (-2.2%)
-  - SPY below both 20D and 50D SMA
-  - Flows decelerated sharply vs prior week (-0.08 < 60% of -0.05)
-  - %>50DMA dropped >5pts vs prior week (65.0% -> 41.6%)
+Bear Indicator: Cautionary (4/8)
+  - At least one index CMF negative (min -0.04)
+  - %>50DMA below 50% (43.0%)
+  - %>200DMA below 55% (53.2%)
+  - Net New Hi% below 2% (0.6%)
 
-FOMO Fragility Index: 🟢 No euphoria (38.7/100)
-  - Stretch: 1.0% of NDX names >2σ above 50D mean, 45.5% above 200DMA, RSI(14) 59.1
-  - Leverage: margin debt +12.1% YoY, net investor credit -0.93$T, VXN 31.0 (as of Nov-26 for margin/credit)
-  - Crowding: top 10 NDX names = 65.1% of index weight, AI-hardware basket correlation 0.80
+FOMO Fragility Index: 🟢 No euphoria (39.9/100)
+  - Stretch: 4.0% of NDX names >2σ above 50D mean, 50.5% above 200DMA, RSI(14) 56.0
+  - Leverage: margin debt +12.1% YoY, net investor credit -0.93$T, VXN 23.5 (as of Nov-26 for margin/credit)
+  - Crowding: top 10 NDX names = 65.0% of index weight, AI-hardware basket correlation 0.81
   Action: No euphoria. Normal operations.
 
-Fed Liquidity: Neutral (59.9/100)
-  - Net Liquidity +101B this week (Fed assets +5B, TGA -95B, ON RRP -1B)
-  - 4-week Net Liquidity trend: +31B
-  - Bank reserves: +87B this week, +32B over 4 weeks
+Fed Liquidity: Neutral (54.3/100)
+  - Net Liquidity +15B this week (Fed assets +7B, TGA -18B, ON RRP +10B)
+  - 4-week Net Liquidity trend: +66B
+  - Bank reserves: +3B this week, +16B over 4 weeks
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 6 pass all gates, 12 watch-only
-  - IREN $12.0 2027-01-22 (35D) -> 85.17% ann.
-  - CRWV $48.0 2027-01-22 (35D) -> 59.96% ann.
-  - DRAM $38.0 2027-01-22 (35D) -> 45.28% ann.
-  - MRVL $155.0 2027-01-22 (35D) -> 38.01% ann.
-  - BE $180.0 2027-01-22 (35D) -> 37.48% ann.
-  - SOFI $12.0 2027-01-22 (35D) -> 31.29% ann.
+CSP candidates: 4 pass all gates, 14 watch-only
+  - MRVL $160.0 2027-01-22 (34D) -> 46.3% ann.
+  - CRWV $46.0 2027-01-22 (34D) -> 45.04% ann.
+  - BE $180.0 2027-01-22 (34D) -> 36.38% ann.
+  - SOFI $12.0 2027-01-22 (34D) -> 30.42% ann.
 
 Earnings scheduled: 13 tickers in next 60D
 
@@ -43,11 +37,11 @@ Data health:
   - breadth: EOD (obs 2026-12-18)
   - sectors: EOD (obs 2026-12-18)
   - volatility: EOD (obs 2026-12-18)
-  - rates: EOD (obs 2026-12-16)
-  - news: EOD (obs 2026-12-18)
-  - earnings: EOD (obs 2026-12-18)
-  - options_chain: EOD (obs 2026-12-18)
+  - rates: EOD (obs 2026-12-17)
+  - news: EOD (obs 2026-12-19)
+  - earnings: EOD (obs 2026-12-19)
+  - options_chain: EOD (obs 2026-12-19)
   - consumer_sentiment: EOD (obs 2026-11-01)
-  - bear_indicator: STALE (obs 2026-12-11)
-  - fomo_fragility: STALE (obs 2026-12-11)
-  - fed_liquidity: STALE (obs 2026-12-09)
+  - bear_indicator: EOD (obs 2026-12-18)
+  - fomo_fragility: EOD (obs 2026-12-18)
+  - fed_liquidity: EOD (obs 2026-12-16)
