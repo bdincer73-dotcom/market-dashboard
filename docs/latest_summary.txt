@@ -1,8 +1,8 @@
-MARKET DASHBOARD — WEEKLY — 2026-12-19
+MARKET DASHBOARD — DAILY — 2026-12-21
 Regime: RED (protect cash)
 
 Why:
-  - RED: RSP underperforming SPY over 5D (-1.99 pts < -0.5 threshold)
+  - RED: RSP underperforming SPY over 5D (-3.05 pts < -0.5 threshold)
 
 Bear Indicator: Cautionary (4/8)
   - At least one index CMF negative (min -0.04)
@@ -23,25 +23,24 @@ Fed Liquidity: Neutral (54.3/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 4 pass all gates, 14 watch-only
-  - MRVL $160.0 2027-01-22 (34D) -> 46.3% ann.
-  - CRWV $46.0 2027-01-22 (34D) -> 45.04% ann.
-  - BE $180.0 2027-01-22 (34D) -> 36.38% ann.
-  - SOFI $12.0 2027-01-22 (34D) -> 30.42% ann.
+CSP candidates: 3 pass all gates, 15 watch-only
+  - IREN $11.0 2027-01-29 (39D) -> 59.56% ann.
+  - CRWV $46.0 2027-01-22 (32D) -> 44.88% ann.
+  - BE $180.0 2027-01-22 (32D) -> 35.61% ann.
 
 Earnings scheduled: 13 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-18)
-  - sectors: EOD (obs 2026-12-18)
-  - volatility: EOD (obs 2026-12-18)
-  - rates: EOD (obs 2026-12-17)
-  - news: EOD (obs 2026-12-19)
-  - earnings: EOD (obs 2026-12-19)
-  - options_chain: EOD (obs 2026-12-19)
+  - breadth: EOD (obs 2026-12-21)
+  - sectors: EOD (obs 2026-12-21)
+  - volatility: EOD (obs 2026-12-21)
+  - rates: EOD (obs 2026-12-18)
+  - news: EOD (obs 2026-12-21)
+  - earnings: EOD (obs 2026-12-21)
+  - options_chain: EOD (obs 2026-12-21)
   - consumer_sentiment: EOD (obs 2026-11-01)
-  - bear_indicator: EOD (obs 2026-12-18)
-  - fomo_fragility: EOD (obs 2026-12-18)
-  - fed_liquidity: EOD (obs 2026-12-16)
+  - bear_indicator: STALE (obs 2026-12-18)
+  - fomo_fragility: STALE (obs 2026-12-18)
+  - fed_liquidity: STALE (obs 2026-12-16)
