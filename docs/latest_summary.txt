@@ -1,8 +1,8 @@
-MARKET DASHBOARD — DAILY — 2026-12-23
-Regime: RED (protect cash)
+MARKET DASHBOARD — DAILY — 2026-12-24
+Regime: AMBER (selective)
 
 Why:
-  - RED: RSP underperforming SPY over 5D (-2.43 pts < -0.5 threshold)
+  - AMBER: RSP not yet confirming the rally (-0.4 pts, below the 0.0 confirm threshold but not underperforming)
 
 Bear Indicator: Cautionary (4/8)
   - At least one index CMF negative (min -0.04)
@@ -23,31 +23,26 @@ Fed Liquidity: Neutral (54.3/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 11 pass all gates, 7 watch-only
-  - TER $215.0 2027-01-22 (30D) -> 67.91% ann.
-  - CRWV $50.0 2027-01-22 (30D) -> 64.24% ann.
-  - COHR $235.0 2027-01-22 (30D) -> 59.28% ann.
-  - IREN $10.0 2027-01-29 (37D) -> 56.23% ann.
-  - LRCX $165.0 2027-01-22 (30D) -> 42.62% ann.
-  - GLW $100.0 2027-01-22 (30D) -> 34.19% ann.
-  - DRAM $36.0 2027-01-22 (30D) -> 34.13% ann.
-  - BE $180.0 2027-01-22 (30D) -> 33.32% ann.
-  - MRVL $140.0 2027-01-29 (37D) -> 31.0% ann.
-  - SOFI $12.0 2027-01-22 (30D) -> 23.32% ann.
-  - XLK $150.0 2027-01-29 (37D) -> 9.14% ann.
+CSP candidates: 6 pass all gates, 12 watch-only
+  - IREN $11.0 2027-01-29 (36D) -> 52.54% ann.
+  - BE $185.0 2027-01-29 (36D) -> 41.38% ann.
+  - DRAM $36.5 2027-01-29 (36D) -> 40.0% ann.
+  - CRWV $45.0 2027-01-29 (36D) -> 27.71% ann.
+  - MRVL $135.0 2027-01-29 (36D) -> 23.66% ann.
+  - GLW $80.0 2027-01-29 (36D) -> 6.97% ann.
 
 Earnings scheduled: 13 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-23)
-  - sectors: EOD (obs 2026-12-23)
-  - volatility: EOD (obs 2026-12-23)
-  - rates: EOD (obs 2026-12-21)
-  - news: EOD (obs 2026-12-23)
-  - earnings: EOD (obs 2026-12-23)
-  - options_chain: EOD (obs 2026-12-23)
+  - breadth: EOD (obs 2026-12-24)
+  - sectors: EOD (obs 2026-12-24)
+  - volatility: EOD (obs 2026-12-24)
+  - rates: EOD (obs 2026-12-22)
+  - news: EOD (obs 2026-12-24)
+  - earnings: EOD (obs 2026-12-24)
+  - options_chain: EOD (obs 2026-12-24)
   - consumer_sentiment: EOD (obs 2026-11-01)
   - bear_indicator: STALE (obs 2026-12-18)
   - fomo_fragility: STALE (obs 2026-12-18)
