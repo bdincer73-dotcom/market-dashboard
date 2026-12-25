@@ -1,4 +1,4 @@
-MARKET DASHBOARD — DAILY — 2026-12-24
+MARKET DASHBOARD — DAILY — 2026-12-25
 Regime: AMBER (selective)
 
 Why:
@@ -24,12 +24,12 @@ Fed Liquidity: Neutral (54.3/100)
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
 CSP candidates: 6 pass all gates, 12 watch-only
-  - IREN $11.0 2027-01-29 (36D) -> 52.54% ann.
-  - BE $185.0 2027-01-29 (36D) -> 41.38% ann.
-  - DRAM $36.5 2027-01-29 (36D) -> 40.0% ann.
-  - CRWV $45.0 2027-01-29 (36D) -> 27.71% ann.
-  - MRVL $135.0 2027-01-29 (36D) -> 23.66% ann.
-  - GLW $80.0 2027-01-29 (36D) -> 6.97% ann.
+  - IREN $11.0 2027-01-29 (35D) -> 54.04% ann.
+  - BE $185.0 2027-01-29 (35D) -> 42.56% ann.
+  - DRAM $36.5 2027-01-29 (35D) -> 41.14% ann.
+  - CRWV $45.0 2027-01-29 (35D) -> 28.5% ann.
+  - MRVL $135.0 2027-01-29 (35D) -> 24.33% ann.
+  - GLW $80.0 2027-01-29 (35D) -> 7.17% ann.
 
 Earnings scheduled: 13 tickers in next 60D
 
@@ -40,9 +40,9 @@ Data health:
   - sectors: EOD (obs 2026-12-24)
   - volatility: EOD (obs 2026-12-24)
   - rates: EOD (obs 2026-12-22)
-  - news: EOD (obs 2026-12-24)
-  - earnings: EOD (obs 2026-12-24)
-  - options_chain: EOD (obs 2026-12-24)
+  - news: EOD (obs 2026-12-25)
+  - earnings: EOD (obs 2026-12-25)
+  - options_chain: EOD (obs 2026-12-25)
   - consumer_sentiment: EOD (obs 2026-11-01)
   - bear_indicator: STALE (obs 2026-12-18)
   - fomo_fragility: STALE (obs 2026-12-18)
