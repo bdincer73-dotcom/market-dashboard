@@ -1,9 +1,9 @@
-MARKET DASHBOARD — DAILY — 2026-12-30
+MARKET DASHBOARD — DAILY — 2026-12-31
 Regime: RED (protect cash)
 
 Why:
-  - RED: 20D breadth Δ-15.2 and 50D breadth Δ-8.0 both deteriorating (both ≤ -2.0 threshold)
-  - RED: 200D breadth weakening (Δ-2.6 ≤ -2.0 threshold)
+  - RED: 20D breadth Δ-14.4 and 50D breadth Δ-7.4 both deteriorating (both ≤ -2.0 threshold)
+  - RED: 200D breadth weakening (Δ-4.4 ≤ -2.0 threshold)
 
 Bear Indicator: Constructive (1/8)
   - At least one index CMF negative (min -0.01)
@@ -21,25 +21,22 @@ Fed Liquidity: Neutral (54.3/100)
   High-beta/AI impact: Limited macro overlay effect either way - lean on breadth/technicals for high-beta positioning rather than this indicator.
   CSP sizing implication: No adjustment from this overlay - size and strike selection should be driven by the regime call and CSP candidate gates as usual.
 
-CSP candidates: 5 pass all gates, 13 watch-only
-  - IREN $11.0 2027-01-29 (30D) -> 76.32% ann.
-  - CRWV $45.0 2027-01-29 (30D) -> 51.64% ann.
-  - DRAM $35.0 2027-01-29 (30D) -> 51.1% ann.
-  - BE $180.0 2027-01-29 (30D) -> 44.61% ann.
-  - MRVL $135.0 2027-02-05 (37D) -> 31.42% ann.
+CSP candidates: 2 pass all gates, 14 watch-only
+  - DRAM $36.0 2027-02-05 (36D) -> 65.62% ann.
+  - MRVL $135.0 2027-02-05 (36D) -> 38.15% ann.
 
 Earnings scheduled: 14 tickers in next 60D
 
 News: 26 tickers with headlines, 0 unavailable
 
 Data health:
-  - breadth: EOD (obs 2026-12-30)
-  - sectors: EOD (obs 2026-12-30)
-  - volatility: EOD (obs 2026-12-30)
+  - breadth: EOD (obs 2026-12-31)
+  - sectors: EOD (obs 2026-12-31)
+  - volatility: EOD (obs 2026-12-31)
   - rates: EOD (obs 2026-12-29)
-  - news: EOD (obs 2026-12-30)
-  - earnings: EOD (obs 2026-12-30)
-  - options_chain: EOD (obs 2026-12-30)
+  - news: EOD (obs 2026-12-31)
+  - earnings: EOD (obs 2026-12-31)
+  - options_chain: EOD (obs 2026-12-31)
   - consumer_sentiment: EOD (obs 2026-11-01)
   - bear_indicator: STALE (obs 2026-12-24)
   - fomo_fragility: STALE (obs 2026-12-24)
